@@ -1,0 +1,6 @@
+@ExamenAzureApi_HostAddress = http://localhost:5073
+
+GET {{ExamenAzureApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
